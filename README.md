@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Felicien Mukamarakiza
 
-**Software Engineering Student | Mastercard Foundation Scholar | Robotics Teleoperator | Aspiring Software Engineer**
+**Software Engineering Student | Robotics Teleoperator | Aspiring Software Engineer**
 
-I'm a Mastercard Foundation Scholar at **[African Leadership University (ALU)](https://www.alueducation.com/)**, pursuing a Bachelor of Science in Software Engineering.
+I'm a student at **[African Leadership University (ALU)](https://www.alueducation.com/)**, pursuing a Bachelor of Science in Software Engineering.
 
 I'm passionate about technology, problem-solving, and building practical solutions that address real-world challenges. My journey combines academic learning, hands-on professional experience, and continuous exploration of emerging technologies.
 
