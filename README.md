@@ -8,9 +8,9 @@ I'm passionate about technology, problem-solving, and building practical solutio
 
 ## 🎓 Education & Professional Journey
 
-- 🎓 **African Leadership University (ALU)** — Mastercard Foundation Scholar, BSc Software Engineering.
-- 🤖 **Verlet Robotics** — Teleoperator, Data Collection. Gaining hands-on experience in robotics operations and data collection.
 - 💻 **The Gym Rwanda** — Admitted to the software development training programme, focused on strengthening my practical software engineering skills.
+- 🤖 **Verlet Robotics** — Teleoperator, Data Collection. Gaining hands-on experience in robotics operations and data collection.
+- 🎓 **African Leadership University (ALU)** — Mastercard Foundation Scholar, BSc Software Engineering.
 
 ## 💻 What I'm Interested In
 
