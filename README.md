@@ -25,7 +25,7 @@ I'm passionate about technology, problem-solving, and building practical solutio
 - Python
 - JavaScript
 - HTML5 & CSS3
-- React
+- Reac
 - PHP
 
 **Tools & Platforms**
@@ -44,8 +44,6 @@ I'm passionate about technology, problem-solving, and building practical solutio
 
 I enjoy turning ideas into practical projects. Some of my work and interests include:
 
-- 🏥 **Patient Appointment Management System** — Exploring digital solutions for healthcare management.
-- 📚 **Math Practice Application** — An interactive learning platform aligned with Rwanda's O-Level and A-Level mathematics curriculum.
 - 🌐 **Personal Portfolio Website** — Showcasing my technical journey, projects, and professional growth.
 - 🌍 **Community Technology Initiatives** — Exploring ways to make technology and digital learning more accessible.
 
